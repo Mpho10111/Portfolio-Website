@@ -16,6 +16,8 @@ Final checks were run against the production bundle with `npm run preview` on a 
 
 Desktop and mobile home previews are saved alongside the check results. Mobile coverage uses browser emulation, not physical devices or a screen-reader session.
 
+Post-review mobile correction: centred the portrait frame below the text and compensated for the PNG's asymmetric transparent margin. Reduced the gap above the portrait. Measured visible-person centre at 320, 390, 430 and 768px widths: within 3px of viewport centre; no horizontal overflow. Desktop positioning is unchanged. Lint and build passed again, and the 390px preview was updated.
+
 The original local and remote `main` branch were recorded at `9853a297ed0873954fa91482f9c3a296c62351ce` before commit/push. The existing Vercel project was not accessed or modified. Only `portfolio-redesign` is intended for push; post-push remote hashes must match the recorded original main and the new V2 commit respectively.
 
 Deployment settings and separation instructions: [deployment-v2.md](deployment-v2.md).

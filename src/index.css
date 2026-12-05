@@ -141,13 +141,15 @@ img { max-width: 100%; display: block; }
   .nav-cv { margin-top: .75rem; }
   .hero-copy { width: 100%; margin: 0; padding-bottom: 0; }
   .hero h1 { font-size: clamp(1.875rem, 4.8vw, 2.75rem); }
-  .hero-description { max-width: 34em; }
+  .hero-description { max-width: 34em; margin-bottom: .75rem; }
   .hero-inner { min-height: auto; padding-top: 3rem; }
-  .hero-visual { position: relative; height: 345px; order: 2; margin-top: 1rem; }
+  .hero-visual { position: relative; height: 345px; order: 2; margin-top: 0; }
   .hero { display: flex; flex-direction: column; }
   .hero-inner { display: contents; }
   .hero-copy { width: min(100% - var(--gutter) * 2, var(--container)); margin-inline: auto; padding-top: 3rem; }
-  .portrait-frame { width: 335px; max-width: 80%; height: 100%; top: auto; bottom: 0; right: calc(var(--gutter) + 1.25rem); transform: none; }
+  .portrait-frame { width: 335px; max-width: 80%; height: 100%; top: auto; bottom: 0; left: 50%; right: auto; transform: translateX(-50%); }
+  /* Centre the person, accounting for the cutout's transparent left margin. */
+  .portrait-main { transform: translateX(-10%); }
   .hero-bottom { order: 3; margin-inline: var(--gutter); padding-block: 1rem; position: relative; z-index: 2; flex-wrap: wrap; }
   .hero-socials { order: 4; margin: 0 var(--gutter) 1rem; }
 }
@@ -155,7 +157,7 @@ img { max-width: 100%; display: block; }
   .hero h1 { font-size: clamp(1.5rem, 5.9vw, 2.25rem); }
   .eyebrow { font-size: .875rem; letter-spacing: .04em; margin-bottom: 1.25rem; }
   .hero-copy { padding-top: 2.5rem; }
-  .hero-description { margin-block: 1.5rem; font-size: 1rem; line-height: 1.65; }
+  .hero-description { margin-block: 1.5rem .75rem; font-size: 1rem; line-height: 1.65; }
   .hero-actions { gap: .75rem; }
   .button { padding-inline: 1rem; font-size: .875rem; }
   .hero-interests { gap: .75rem 1.25rem; }
