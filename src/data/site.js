@@ -22,7 +22,7 @@ export const selectedProjects = [
   {
     id: 'toodle',
     title: 'Toodle — Tutor Management System',
-    description: 'A tutor management system, built through code and collaboration.',
+    description: 'Built for the School of Computer Science and Applied Mathematics.',
     liveUrl: 'https://toodle-neon.vercel.app/',
     caseStudyUrl: null,
     images: [
