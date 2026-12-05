@@ -160,12 +160,15 @@ img { max-width: 100%; display: block; }
   .hero-description { margin-block: 1.5rem .75rem; font-size: 1rem; line-height: 1.65; }
   .hero-actions { gap: .75rem; }
   .button { padding-inline: 1rem; font-size: .875rem; }
-  .hero-interests { gap: .75rem 1.25rem; }
+  .hero-bottom { flex-direction: column; align-items: stretch; gap: 1.25rem; }
+  .hero-interests { display: grid; grid-template-columns: repeat(2, max-content); justify-content: center; gap: .875rem 1rem; }
+  .hero-interests li { gap: .5rem; font-size: clamp(.75rem, 3.33vw, .8125rem); }
   .hero-interests li + li { border: 0; padding: 0; }
+  .hero-interests li:last-child { grid-column: 1 / -1; justify-self: center; }
   .hero-visual { height: 280px; }
   .portrait-frame { width: 290px; }
   .hero-socials { gap: .5rem; }
-  .scroll-cue { font-size: .625rem; gap: .5rem; }
+  .scroll-cue { align-self: center; font-size: .625rem; gap: .5rem; }
   .about, .skills, .projects, .datathons, .contact { padding-block: 3rem; }
 }
 @media (prefers-reduced-motion: reduce) {
