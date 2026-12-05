@@ -100,8 +100,8 @@ export const beyondScreen = {
       title: 'Leadership',
       caption: 'Taking initiative has been part of my journey for a long time.',
       images: [
-        { src: '/images/beyond/leadership-signing.jpeg', alt: 'Mpho seated in a school blazer, signing a document', caption: 'Signing in my school blazer.' },
-        { src: '/images/beyond/leadership-group.jpeg', alt: 'A school leadership group in blazers beneath red balloons', caption: 'Together in our school blazers.' },
+        { src: '/images/beyond/leadership-signing.jpeg', alt: 'Mpho signing a document at the Learner Executive Council inauguration', caption: 'Learner Executive Council Inauguration' },
+        { src: '/images/beyond/leadership-group.jpeg', alt: 'Learner leaders in school blazers beneath red balloons for Valentine’s Day initiatives', caption: 'Valentine’s Day Initiatives' },
       ],
     },
     {
