@@ -1,4 +1,4 @@
-import { FiArrowDown, FiBarChart2, FiCode, FiLayers } from 'react-icons/fi';
+import { FiBarChart2, FiCode, FiLayers } from 'react-icons/fi';
 import { site } from '../data/site';
 
 const interests = [[FiCode, 'Computer Science'], [FiBarChart2, 'Business Analytics'], [FiLayers, 'Product Management']];
@@ -24,7 +24,6 @@ export default function Hero() {
           <ul className="hero-interests" aria-label="Professional interests">
             {interests.map(([Icon, label]) => <li key={label}><Icon aria-hidden="true" /><span>{label}</span></li>)}
           </ul>
-          <a className="scroll-cue" href="#career-focus">SCROLL TO EXPLORE <FiArrowDown aria-hidden="true" /></a>
         </div>
       </div>
     </section>
