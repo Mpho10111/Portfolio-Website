@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import emailjs from 'emailjs-com';
 import { FiArrowUp, FiX } from 'react-icons/fi';
 import { FaEnvelope, FaGithub, FaLinkedin } from 'react-icons/fa';
-import { contact, site } from '../data/site';
+import { contact } from '../data/site';
 import './Contact.css';
 
 const socialIcons = { LinkedIn: <FaLinkedin aria-hidden="true" />, GitHub: <FaGithub aria-hidden="true" />, Email: <FaEnvelope aria-hidden="true" /> };
@@ -66,9 +66,7 @@ export default function Contact() {
         <p className="connect-introduction">{contact.description}</p>
         <div className="connect-actions">
           <button className="button button-primary" onClick={() => setOpen(true)} aria-haspopup="dialog" aria-controls="contact-dialog">Get in touch</button>
-          {site.cvUrl ? <a className="button button-secondary" href={site.cvUrl} download>Download CV ↗</a> : <button className="button button-secondary" disabled aria-describedby="connect-cv-note">Download CV ↗</button>}
         </div>
-        {!site.cvUrl && <p id="connect-cv-note" className="connect-cv-note">CV available once uploaded.</p>}
         <ul className="connect-socials" aria-label="Social and email links">{contact.links.map(link => <li key={link.label}><a href={link.href} {...(link.href.startsWith('https:') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{socialIcons[link.label]}{link.label}<span aria-hidden="true"> ↗</span></a></li>)}</ul>
       </div>
     </section>
