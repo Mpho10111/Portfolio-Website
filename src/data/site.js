@@ -80,7 +80,7 @@ export const journey = {
       title: 'Then everything clicked.',
       paragraphs: [
         "My final year introduced me to Software Development, and I couldn't have anticipated how much I would enjoy it.",
-        "I genuinely looked forward to every lecture. Practices and frameworks I had encountered during vacation work suddenly made sense. Learning from an industry professional helped me understand how each stage of development fits into the bigger picture.",
+        "I genuinely looked forward to every Software Design lecture and didn't want to miss one. Practices and frameworks I had encountered during vacation work suddenly made sense. Learning from an industry professional helped me understand how each stage of development fits into the bigger picture.",
         'I discovered just how much happens before a single line of code is written.',
         'When our group projects began, I naturally found myself taking initiative in planning, organising meetings, defining product backlogs, dividing responsibilities and managing our work tracker.',
         'I earned a high A in Software Development, but beyond the mark, I discovered just how much I enjoyed taking on responsibilities similar to those of a product owner.',
