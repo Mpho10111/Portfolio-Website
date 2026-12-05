@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import emailjs from 'emailjs-com';
 import { FiArrowUp, FiX } from 'react-icons/fi';
-import { FaEnvelope, FaGithub, FaLinkedin, FaWhatsapp } from 'react-icons/fa';
+import { FaEnvelope, FaGithub, FaLinkedin } from 'react-icons/fa';
 import { contact, site } from '../data/site';
 import './Contact.css';
 
-const socialIcons = { LinkedIn: <FaLinkedin aria-hidden="true" />, GitHub: <FaGithub aria-hidden="true" />, Email: <FaEnvelope aria-hidden="true" />, WhatsApp: <FaWhatsapp aria-hidden="true" /> };
+const socialIcons = { LinkedIn: <FaLinkedin aria-hidden="true" />, GitHub: <FaGithub aria-hidden="true" />, Email: <FaEnvelope aria-hidden="true" /> };
 
 export default function Contact() {
   const [open, setOpen] = useState(false);

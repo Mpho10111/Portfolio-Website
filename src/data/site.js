@@ -179,6 +179,5 @@ export const contact = {
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/mpho-murashiwa/' },
     { label: 'GitHub', href: 'https://github.com/Mpho10111' },
     { label: 'Email', href: 'mailto:mphomurashiwa@gmail.com' },
-    { label: 'WhatsApp', href: 'https://wa.me/27782321866' },
   ],
 };
