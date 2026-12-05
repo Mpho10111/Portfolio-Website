@@ -1,7 +1,7 @@
 export const site = {
   introduction: 'Final-year Computer Science student exploring Business Analytics and Product Management — turning ideas, insights and user needs into practical, people-centred solutions.',
   portrait: '/images/hero-portrait.png',
-  cvUrl: '/documents/Mpho_Murashiwa_CV3.pdf',
+  cvUrl: '/documents/Mpho_Murashiwa_Updated_CV.pdf',
 };
 export const careerFocus = {
   label: '01 / WHERE I FIT',
@@ -22,7 +22,7 @@ export const selectedProjects = [
   {
     id: 'toodle',
     title: 'Toodle — Tutor Management System',
-    description: 'A system designed to simplify tutor allocation and management.',
+    description: 'Implemented frontend features and automated tests; coordinated sprint planning, backlogs and task tracking for a team tutor-management system.',
     liveUrl: 'https://toodle-neon.vercel.app/',
     caseStudyUrl: null,
     images: [
@@ -48,7 +48,7 @@ export const selectedProjects = [
     liveUrl: null,
     caseStudyUrl: null,
     images: [
-      { src: '/project2.png', alt: 'V1 — original blue-and-white personal portfolio', caption: 'V1 — Original' },
+      { src: '/project2.png', alt: 'V1 — original blue-and-white personal portfolio', caption: 'V1 — Original', liveUrl: 'https://portfolio-website-2fu14nf8r-chipoza.vercel.app/', linkLabel: 'View V1' },
       { src: '/images/projects/portfolio-v2.png', alt: 'V2 — approved charcoal-and-pink personal portfolio hero', caption: 'V2 — Current' },
     ],
   },
@@ -71,7 +71,7 @@ export const journey = {
       id: 'data',
       title: 'What can data tell us?',
       paragraphs: [
-        'In 2025, I was selected to be part of the Wits Data Science team, which introduced me to another fascinating side of technology.',
+        'In 2025, I was selected for the Wits MSS Data Science Interest Group to represent Wits in national competitions, which introduced me to another fascinating side of technology.',
         'I began to appreciate the power of data, the insights we could uncover from it, and the significant role it plays in artificial intelligence.',
       ],
     },
@@ -139,6 +139,7 @@ export const recognition = {
     { id: 'awards', title: 'Awards & Achievements', entries: [
       { id: 'ibm-z-2025', title: 'IBM Z Datathon 2025', result: 'First place', year: '2025', context: 'Team achievement · at TUT, South Africa', accent: 'gold', src: '/datathon1.png', alt: 'Certificate awarded to Mpho Murashiwa for First Position at TUT, South Africa in the IBM Z Datathon 2025.' },
       { id: 'dirisa-2025', title: 'Annual DIRISA Student Datathon Challenge', result: 'Third place — Research', year: '2025', context: 'Team achievement · University of the Witwatersrand', accent: 'bronze', src: '/datathon2.png', alt: 'Certificate awarded to Mpho L. Murashiwa, University of the Witwatersrand, for third place research at the Annual DIRISA Student Datathon Challenge, 30 November–3 December 2025.' },
+      { id: 'ibm-z-ambassador-2026', title: 'IBM Z Datathon 2026', result: 'Campus Ambassador', year: '2026', context: 'Wits University · 17 October 2026 · Certificate of Appreciation', src: '/images/certificates/ibm-z-campus-ambassador-2026.png', pdfUrl: '/documents/IBM_Z_Datathon_2026_Campus_Ambassador.pdf', alt: 'Certificate of Appreciation presented to Mpho Murashiwa for support as a Campus Ambassador at Wits University during the IBM Z Datathon on 17 October 2026.' },
     ] },
     { id: 'learning', title: 'Continuous Learning', entries: [
       { id: 'green-digital-2026', title: 'Green Digital Infrastructure Training', result: 'Certificate of attendance', year: '2026', src: '/greendigitalcert.png', alt: 'Certificate of attendance presented to Mpho Murashiwa for Green Digital Infrastructure Training on 16–17 April 2026.' },
@@ -153,7 +154,7 @@ export const toolkit = {
   columns: [
     { id: 'build', title: 'Build', subtitle: 'Software & Technology', accent: '#8F8BDB', groups: [
       { label: 'Languages', skills: ['Python', 'Java', 'C++', 'JavaScript', 'HTML', 'CSS'] },
-      { label: 'Development', skills: ['React', 'Node.js', 'Tailwind CSS'] },
+      { label: 'Development', skills: ['React', 'Node.js', 'Express', 'Tailwind CSS'] },
       { label: 'Practices', skills: ['Git', 'REST APIs', 'Software Testing'] },
     ] },
     { id: 'understand', title: 'Understand', subtitle: 'Data & Analytics', accent: '#E79CB9', groups: [
@@ -162,9 +163,9 @@ export const toolkit = {
       { label: 'Methods', skills: ['Machine Learning', 'Predictive Modelling', 'Data Visualisation'] },
     ] },
     { id: 'shape', title: 'Shape', subtitle: 'Product & Business', accent: '#95C8BA', groups: [
-      { label: 'Planning', skills: ['Requirements Analysis', 'Product Backlogs', 'Task Prioritisation'] },
-      { label: 'Methodologies', skills: ['Agile', 'Scrum', 'Software Design'] },
-      { label: 'Delivery', skills: ['Documentation', 'Work Tracking', 'Trello', 'Team Collaboration'] },
+      { label: 'Planning', skills: ['Requirements Analysis', 'Product Backlogs', 'Project Planning'] },
+      { label: 'Methodologies', skills: ['Agile', 'Scrum', 'UML'] },
+      { label: 'Delivery', skills: ['Documentation', 'Work Tracking', 'Team Collaboration'] },
     ] },
   ],
   interpersonal: { label: 'Interpersonal Skills', skills: ['Public Speaking', 'Presentations', 'Leadership', 'Communication', 'Problem-Solving'] },

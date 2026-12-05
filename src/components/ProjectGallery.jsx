@@ -4,6 +4,7 @@ import { FiChevronLeft, FiChevronRight, FiMaximize2, FiArrowUpRight } from 'reac
 export default function ProjectGallery({ project, position, onEnlarge }) {
   const [index, setIndex] = useState(0);
   const image = project.images[index];
+  const liveUrl = image.liveUrl || project.liveUrl;
   const change = direction => setIndex(value => (value + direction + project.images.length) % project.images.length);
   return (
     <article style={{ order: position }} className="work-panel" aria-label={project.title} data-project={project.id}>
@@ -23,7 +24,7 @@ export default function ProjectGallery({ project, position, onEnlarge }) {
       </div>
       <h3>{project.title}</h3>
       <p>{project.description}</p>
-      {project.liveUrl && <a className="work-project-link" href={project.liveUrl} target="_blank" rel="noopener noreferrer">View project <FiArrowUpRight aria-hidden="true" /><span className="sr-only">: {project.title} (opens in a new tab)</span></a>}
+      {liveUrl && <a className="work-project-link" href={liveUrl} target="_blank" rel="noopener noreferrer">{image.linkLabel || 'View project'} <FiArrowUpRight aria-hidden="true" /><span className="sr-only">: {project.title} (opens in a new tab)</span></a>}
       {project.caseStudyUrl && <a className="work-project-link" href={project.caseStudyUrl}>Read case study</a>}
     </article>
   );

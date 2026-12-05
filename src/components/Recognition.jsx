@@ -32,7 +32,7 @@ function CertificateViewer({ certificate, onClose }) {
   return <dialog ref={dialogRef} className="certificate-viewer" aria-labelledby="certificate-title" aria-describedby="certificate-help" onCancel={event => { event.preventDefault(); onClose(); }} onClick={event => { if (event.target === event.currentTarget) onClose(); }}>
     <div className="certificate-content">
       <header className="certificate-header">
-        <div><h3 id="certificate-title">{certificate.title}</h3><p>{certificate.result} · {certificate.year}</p></div>
+        <div><h3 id="certificate-title">{certificate.title}</h3><p>{certificate.result} · {certificate.year}</p>{certificate.pdfUrl && <a className="certificate-original" href={certificate.pdfUrl} target="_blank" rel="noopener noreferrer">Original PDF ↗</a>}</div>
         <button className="certificate-close" onClick={onClose} aria-label="Close certificate"><FiX aria-hidden="true" /></button>
       </header>
       <div className="certificate-toolbar" role="group" aria-label="Certificate zoom">

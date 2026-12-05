@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Responsive 1440",
+    "pass": true
+  },
+  {
+    "name": "Responsive 768",
+    "pass": true
+  },
+  {
+    "name": "Responsive 390",
+    "pass": true
+  },
+  {
+    "name": "Responsive 320",
+    "pass": true
+  },
+  {
+    "name": "2025 award retained separately",
+    "pass": true
+  },
+  {
+    "name": "Campus ambassador date and Wits",
+    "pass": true
+  },
+  {
+    "name": "Latest CV PDF",
+    "pass": true
+  },
+  {
+    "name": "Certificate opens 1440",
+    "pass": true
+  },
+  {
+    "name": "Certificate zoom 1440",
+    "pass": true
+  },
+  {
+    "name": "Original PDF accessible 1440",
+    "pass": true
+  },
+  {
+    "name": "Certificate closes and restores 1440",
+    "pass": true
+  },
+  {
+    "name": "Certificate opens 390",
+    "pass": true
+  },
+  {
+    "name": "Certificate zoom 390",
+    "pass": true
+  },
+  {
+    "name": "Original PDF accessible 390",
+    "pass": true
+  },
+  {
+    "name": "Certificate closes and restores 390",
+    "pass": true
+  },
+  {
+    "name": "V1 direct original URL",
+    "pass": true
+  },
+  {
+    "name": "V1 URL not mislabeled on V2 slide",
+    "pass": true
+  },
+  {
+    "name": "Toodle technical and product contributions",
+    "pass": true
+  },
+  {
+    "name": "Journey MSS reference",
+    "pass": true
+  },
+  {
+    "name": "CV-aligned product skills",
+    "pass": true
+  }
+]

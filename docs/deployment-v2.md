@@ -37,7 +37,7 @@ Contact form keeps the existing EmailJS package, variable names and template fie
 ## Content and assets
 
 - `src/data/site.js`: content, projects, personal galleries, recognition, toolkit, social links and CV path.
-- Real CV: `public/documents/Mpho_Murashiwa_CV3.pdf`, used by navigation and download action.
+- Current CV: `public/documents/Mpho_Murashiwa_Updated_CV.pdf`, used by the navigation's View CV action.
 - Original V1 images and certificates remain present. V2 artwork is under `public/images/`.
 - Current site uses anchor navigation, with no client-side path router or required rewrite rules.
 - Google Fonts are external; system font fallbacks remain available.
