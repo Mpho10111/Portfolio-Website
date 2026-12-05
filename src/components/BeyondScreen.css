@@ -1,0 +1,49 @@
+.beyond-screen { padding-block: clamp(1.25rem, 3vh, 2rem); background: var(--color-background-deep); border-top: 1px solid var(--color-border); }
+.beyond-heading { margin-bottom: 1.5rem; }
+.beyond-eyebrow { color: var(--color-accent); font: 500 .75rem/1.5 var(--font-mono); letter-spacing: .1em; margin: 0 0 .75rem; }
+.beyond-heading h2 { color: var(--color-text-primary); font-size: clamp(1.75rem, 2.6vw, 2.25rem); font-weight: 600; letter-spacing: -.035em; line-height: 1.2; margin: 0; }
+.beyond-heading h2 span { color: var(--color-accent); }
+.beyond-introduction { color: var(--color-text-secondary); font-size: 1rem; line-height: 1.6; margin: .75rem 0 0; }
+.beyond-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 2rem; }
+.beyond-tile { display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; min-width: 0; padding: 0 0 .75rem; border: 0; border-bottom: 1px solid var(--color-border); background: transparent; color: var(--color-text-primary); text-align: left; transition: border-color 180ms ease; }
+.beyond-tile > img { display: block; width: 100%; height: clamp(100px, 19svh, 165px); flex-shrink: 0; object-fit: contain; object-position: center; padding: .375rem; background: #151518; border: 1px solid var(--color-border); border-radius: 4px; }
+.beyond-tile-copy { display: flex; flex-direction: column; align-items: flex-start; flex: 1; margin-top: .625rem; }
+.beyond-tile-title { display: block; font-size: 1.125rem; line-height: 1.35; letter-spacing: -.015em; font-weight: 500; }
+.beyond-tile-caption { display: block; color: var(--color-text-secondary); font-size: .875rem; line-height: 1.5; margin-top: .375rem; }
+.beyond-tile-cue { display: block; color: var(--color-accent); font-size: .75rem; line-height: 1.5; margin-top: auto; padding-top: .375rem; }
+.beyond-tile:hover { border-color: #754052; }
+.beyond-tile:hover .beyond-tile-cue { text-decoration: underline; text-underline-offset: 3px; }
+.beyond-gallery { width: min(960px, calc(100% - 2rem)); max-width: none; max-height: calc(100svh - 2rem); padding: 1.25rem; border: 1px solid var(--color-border); border-radius: 6px; color: var(--color-text-primary); background: var(--color-background-deep); overflow: auto; }
+.beyond-gallery::backdrop { background: #000e; }
+.beyond-gallery-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
+.beyond-gallery-header h3 { margin: 0; font-size: 1.25rem; line-height: 1.4; font-weight: 500; letter-spacing: -.02em; }
+.beyond-close, .beyond-gallery-navigation button { display: grid; place-items: center; flex-shrink: 0; width: 40px; height: 40px; padding: 0; border: 1px solid var(--color-border); border-radius: 50%; color: var(--color-text-primary); background: transparent; }
+.beyond-close:hover, .beyond-gallery-navigation button:hover { color: var(--color-accent); border-color: #754052; }
+.beyond-figure { margin: 0; }
+.beyond-gallery-photo { height: clamp(140px, calc(100svh - 350px), 520px); }
+.beyond-gallery-photo img { width: 100%; height: 100%; object-fit: contain; animation: beyond-photo-in 180ms ease both; }
+.beyond-figure figcaption { margin-top: .75rem; text-align: center; }
+.beyond-image-caption { display: block; font-size: .8125rem; color: var(--color-text-secondary); line-height: 1.5; }
+.beyond-category-caption { display: block; color: var(--color-text-primary); font-size: .9375rem; line-height: 1.6; margin-top: .5rem; }
+.beyond-gallery-navigation { display: flex; align-items: center; justify-content: center; gap: 1.25rem; margin-top: 1rem; }
+.beyond-photo-count { color: var(--color-text-secondary); font: .75rem var(--font-mono); }
+@keyframes beyond-photo-in { from { opacity: .4; } to { opacity: 1; } }
+@media (min-width: 901px) and (max-height: 700px) {
+  .beyond-grid { gap: 1rem 2rem; }
+  .beyond-tile { display: grid; grid-template-columns: 140px 1fr; gap: 1rem; align-items: center; }
+  .beyond-tile > img { height: 120px; }
+  .beyond-tile-copy { margin: 0; }
+}
+@media (max-width: 650px) {
+  .beyond-grid { gap: 1rem; }
+  .beyond-heading { margin-bottom: 1.25rem; }
+  .beyond-tile > img { height: 110px; }
+  .beyond-tile-title { font-size: 1rem; }
+  .beyond-tile-caption { font-size: .875rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .beyond-gallery { padding: 1rem; }
+  .beyond-gallery-photo { height: clamp(140px, calc(100svh - 390px), 440px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .beyond-tile { transition: none; }
+  .beyond-gallery-photo img { animation: none; }
+}

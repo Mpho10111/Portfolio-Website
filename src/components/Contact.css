@@ -1,0 +1,35 @@
+.connect { padding-block: clamp(2.5rem, 7vh, 4.5rem); background: var(--color-background-deep); border-top: 1px solid var(--color-border); }
+.connect-eyebrow { color: var(--color-accent); font: 500 .75rem/1.5 var(--font-mono); letter-spacing: .1em; margin: 0 0 1rem; }
+.connect h2 { max-width: 21ch; margin: 0; font-size: clamp(1.875rem, 3.2vw, 2.75rem); font-weight: 600; line-height: 1.2; letter-spacing: -.035em; }
+.connect h2 span, .connect-dialog-header h3 span { color: var(--color-accent); }
+.connect-introduction { color: var(--color-text-secondary); font-size: 1rem; max-width: 55ch; margin: 1.25rem 0 1.75rem; }
+.connect-actions { display: flex; flex-wrap: wrap; gap: 1rem; }
+.connect-actions .button-secondary { color: var(--color-text-primary); }
+.connect-actions button:disabled { opacity: .45; }
+.connect-cv-note { margin: .625rem 0 0; font-size: .75rem; color: var(--color-text-secondary); }
+.connect-socials { display: flex; flex-wrap: wrap; gap: .75rem 1.75rem; list-style: none; margin: 2rem 0 0; padding: 0; }
+.connect-socials a { display: inline-flex; align-items: center; gap: .5rem; min-height: 40px; }
+.connect-socials a > svg { width: 1rem; height: 1rem; flex-shrink: 0; }
+.connect-socials a, .connect-email { font-size: .875rem; text-decoration: none; }
+.connect-socials a:hover, .connect-email:hover { color: var(--color-accent); text-decoration: underline; text-underline-offset: 4px; }
+.connect-socials a span { color: var(--color-accent); }
+.site-footer { background: var(--color-background-deep); border-top: 1px solid var(--color-border); padding-block: 1.25rem; }
+.site-footer > div { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.site-footer p { margin: 0; color: var(--color-text-secondary); font-size: .75rem; }
+.site-footer a { display: inline-flex; align-items: center; gap: .5rem; font-size: .75rem; min-height: 40px; text-decoration: none; }
+.site-footer a:hover { color: var(--color-accent); }
+.connect-dialog { width: min(560px, calc(100% - 2rem)); max-width: none; max-height: calc(100svh - 2rem); padding: 1.5rem; border: 1px solid var(--color-border); border-radius: 6px; color: var(--color-text-primary); background: var(--color-background-deep); overflow: auto; }
+.connect-dialog::backdrop { background: #000e; }
+.connect-dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.25rem; }
+.connect-dialog-header h3 { margin: 0; font-size: 1.5rem; font-weight: 500; letter-spacing: -.025em; }
+.connect-close { width: 40px; height: 40px; display: grid; place-items: center; background: transparent; color: var(--color-text-primary); border: 1px solid var(--color-border); border-radius: 4px; flex-shrink: 0; }
+.connect-close:hover { border-color: var(--color-accent); }
+.connect-dialog fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.connect-dialog label { display: block; font-size: .8125rem; margin-bottom: .375rem; }
+.connect-dialog label span { color: var(--color-text-secondary); font-size: .75rem; }
+.connect-dialog input, .connect-dialog textarea { width: 100%; padding: .625rem .75rem; border: 1px solid var(--color-border); background: var(--color-surface); color: var(--color-text-primary); border-radius: 4px; margin: 0 0 .875rem; font-size: 1rem; }
+.connect-dialog textarea { resize: vertical; min-height: 110px; }
+.connect-dialog button:disabled { opacity: .5; }
+.connect-status { font-size: .8125rem; min-height: 1.6em; margin: .75rem 0; }
+.connect-email { color: var(--color-text-secondary); overflow-wrap: anywhere; }
+@media (max-width: 650px) { .connect-dialog { padding: 1rem; } .connect-socials { gap: 1.25rem; } }

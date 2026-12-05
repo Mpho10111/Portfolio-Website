@@ -1,49 +1,28 @@
-//Import the component
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import About from "./components/About";
-import Skills from "./components/Skills";
-import Projects from "./components/Projects";
-import Datathons from "./components/Datathons";
-import Contact from "./components/Contact";
+﻿import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import CareerFocus from './components/CareerFocus';
+import Skills from './components/Skills';
+import Projects from './components/Projects';
+import Journey from './components/Journey';
+import BeyondScreen from './components/BeyondScreen';
+import Recognition from './components/Recognition';
+import Contact from './components/Contact';
 
-function App(){
-  
-  return(
+export default function App() {
+  return (
     <>
-      <Navbar
-        name= "Mpho Murashiwa"
-        linkOne="Home"
-        linkTwo="About"
-        linkThree="Resume"
-        linkFour="Skills"
-        linkFive="Projects"
-        linkSix="Contact"
-      
-      />
-      <Hero
-        name="Hi, I'm Mpho"
-        description= "Deeply passionate about life, growth, and becoming someone my Creator, my loved ones, and my future self can be proud of."
-      />
-      <About
-
-      /> 
-      <Skills
-
-      />
-      <Projects
-
-      />
-      <Datathons
-
-      />
-      <Contact
-
-      />
+      <a className="skip-link" href="#main-content">Skip to main content</a>
+      <Navbar />
+      <main id="main-content" tabIndex={-1}>
+        <Hero />
+        <CareerFocus />
+        <Projects />
+        <Journey />
+        <BeyondScreen />
+        <Recognition />
+        <Skills />
+        <Contact />
+      </main>
     </>
-  )
-
-
+  );
 }
-
-export default App;

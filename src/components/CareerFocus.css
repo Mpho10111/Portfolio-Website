@@ -1,0 +1,52 @@
+.career-focus { padding-block: clamp(1.5rem, 3vh, 2.5rem); border-top: 1px solid var(--color-border); background: var(--color-background); }
+.career-focus__eyebrow { color: var(--color-accent); font: 500 .75rem/1.5 var(--font-mono); letter-spacing: .1em; margin: 0 0 .75rem; }
+.career-focus h2 { font-size: clamp(1.75rem, 2.6vw, 2.25rem); line-height: 1.2; font-weight: 600; letter-spacing: -.035em; margin: 0; }
+.career-focus h2 span { color: var(--color-accent); }
+.career-focus__visual { max-width: 440px; margin: 1rem auto 0; }
+.career-focus__diagram { display: block; width: 100%; height: auto; overflow: visible; }
+.career-focus__circle { cursor: pointer; outline: none; }
+.career-focus__circle > circle { fill: var(--circle-color); fill-opacity: .09; stroke: var(--circle-outline); stroke-opacity: .8; stroke-width: 1; filter: drop-shadow(0 0 8px transparent); transition: fill-opacity 240ms ease, stroke 240ms ease, stroke-opacity 240ms ease, stroke-width 240ms ease, filter 240ms ease; }
+.career-focus__circle:hover > circle, .career-focus__circle:focus-visible > circle { fill-opacity: .2; stroke: var(--circle-color); stroke-opacity: 1; stroke-width: 1.5; filter: drop-shadow(0 0 8px color-mix(in srgb, var(--circle-color) 30%, transparent)); }
+.career-focus__circle[aria-pressed='true'] > circle { fill-opacity: .24; stroke: var(--circle-color); stroke-opacity: 1; stroke-width: 1.5; filter: drop-shadow(0 0 8px color-mix(in srgb, var(--circle-color) 30%, transparent)); }
+.career-focus__circle:focus-visible > circle { stroke: var(--color-text-primary); stroke-opacity: 1; stroke-width: 2.5; stroke-dasharray: 4 4; }
+.career-focus__label { font: 500 25px var(--font-body); fill: var(--color-text-primary); pointer-events: none; }
+.career-focus__label--wide { font-size: 23px; }
+.career-focus__word { font: 400 18px var(--font-body); fill: var(--color-text-secondary); pointer-events: none; }
+.career-focus__person, .career-focus__annotation { cursor: pointer; outline: none; }
+.career-focus__person-hit { fill: transparent; stroke: transparent; }
+.career-focus__figure { stroke: var(--color-text-primary); stroke-width: 2; pointer-events: none; transition: stroke 240ms ease; }
+.career-focus__person:hover .career-focus__figure, .career-focus__person:focus-visible .career-focus__figure, .career-focus__person[aria-pressed='true'] .career-focus__figure { stroke: var(--color-accent); }
+.career-focus__person:focus-visible .career-focus__person-hit, .career-focus__annotation:focus-visible rect { stroke: var(--color-accent); stroke-width: 2; stroke-dasharray: 4 4; }
+.career-focus__diagram marker path { stroke: var(--color-accent); }
+.career-focus__arrow { color: var(--color-accent); stroke: currentColor; stroke-width: 1.5; fill: none; stroke-linecap: round; opacity: .85; pointer-events: none; }
+.career-focus__annotation text { font: 34px 'Segoe Print', 'Bradley Hand', 'Comic Sans MS', cursive; fill: var(--color-accent); pointer-events: none; }
+.career-focus__annotation text { transition: fill 240ms ease; }
+.career-focus__annotation:hover text, .career-focus__annotation:focus-visible text { fill: #ff8cb7; text-decoration: underline; }
+.career-focus__hint { display: flex; align-items: center; justify-content: center; gap: .5rem; margin: 0 0 .75rem; color: var(--color-text-secondary); font-size: .8125rem; }
+.career-focus__hint svg { width: 14px; height: 14px; flex-shrink: 0; }
+.career-focus__explanation-content { animation: career-description-in 220ms ease both; }
+@keyframes career-description-in { from { opacity: 0; } to { opacity: 1; } }
+.career-focus__explanation { scroll-margin-bottom: 1.5rem; border-top: 1px solid var(--color-border); max-width: 540px; min-height: 100px; padding-top: 1rem; margin: 0 auto; text-align: center; }
+.career-focus__explanation h3 { color: var(--explanation-color); font-size: 1.125rem; font-weight: 500; margin: 0 0 .5rem; }
+.career-focus__explanation p { color: var(--color-text-secondary); font-size: 1rem; line-height: 1.6; margin: 0; }
+@media (min-width: 901px) and (max-height: 700px) {
+  .career-focus { padding-block: .75rem; }
+  .career-focus h2 { font-size: 1.75rem; }
+  .career-focus__eyebrow { margin-bottom: .5rem; }
+  .career-focus__visual { max-width: 260px; margin-top: .5rem; }
+  .career-focus__label { font-size: 32px; }
+  .career-focus__label--wide { font-size: 28px; }
+  .career-focus__word { font-size: 26px; }
+  .career-focus__explanation { min-height: 90px; padding-top: .75rem; }
+}
+@media (max-width: 650px) {
+  .career-focus__label { font-size: 30px; }
+  .career-focus__label--wide { font-size: 26px; }
+  .career-focus__word { font-size: 24px; }
+  .career-focus__annotation text { font-size: 40px; }
+  .career-focus__explanation { min-height: 135px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .career-focus__circle > circle, .career-focus__figure, .career-focus__annotation text { transition: none; }
+  .career-focus__explanation-content { animation: none; }
+}

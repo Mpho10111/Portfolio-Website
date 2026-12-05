@@ -1,0 +1,163 @@
+{
+  "origin": "local production preview",
+  "checks": [
+    {
+      "name": "layout 1920",
+      "pass": true
+    },
+    {
+      "name": "layout 1440",
+      "pass": true
+    },
+    {
+      "name": "layout 1024",
+      "pass": true
+    },
+    {
+      "name": "layout 768",
+      "pass": true
+    },
+    {
+      "name": "layout 390",
+      "pass": true
+    },
+    {
+      "name": "layout 320",
+      "pass": true
+    },
+    {
+      "name": "All 25 public assets served with matching sizes",
+      "pass": true
+    },
+    {
+      "name": "Real CV served and download enabled",
+      "pass": true
+    },
+    {
+      "name": "Mobile navigation closes and targets Contact",
+      "pass": true
+    },
+    {
+      "name": "Active nav home",
+      "pass": true
+    },
+    {
+      "name": "Active nav projects",
+      "pass": true
+    },
+    {
+      "name": "Active nav skills",
+      "pass": true
+    },
+    {
+      "name": "Active nav contact",
+      "pass": true
+    },
+    {
+      "name": "Venn selection 0",
+      "pass": true
+    },
+    {
+      "name": "Venn selection 1",
+      "pass": true
+    },
+    {
+      "name": "Venn selection 2",
+      "pass": true
+    },
+    {
+      "name": "Journey three chapters and close",
+      "pass": true
+    },
+    {
+      "name": "Personal gallery leadership",
+      "pass": true
+    },
+    {
+      "name": "Gallery next leadership",
+      "pass": true
+    },
+    {
+      "name": "Personal gallery netball",
+      "pass": true
+    },
+    {
+      "name": "Gallery next netball",
+      "pass": true
+    },
+    {
+      "name": "Personal gallery athletics",
+      "pass": true
+    },
+    {
+      "name": "Gallery next athletics",
+      "pass": true
+    },
+    {
+      "name": "Personal gallery parkrun",
+      "pass": true
+    },
+    {
+      "name": "Certificate 0",
+      "pass": true
+    },
+    {
+      "name": "Certificate zoom 0",
+      "pass": true
+    },
+    {
+      "name": "Certificate 1",
+      "pass": true
+    },
+    {
+      "name": "Certificate zoom 1",
+      "pass": true
+    },
+    {
+      "name": "Certificate 2",
+      "pass": true
+    },
+    {
+      "name": "Certificate zoom 2",
+      "pass": true
+    },
+    {
+      "name": "Project image viewer",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion disables animation",
+      "pass": true
+    },
+    {
+      "name": "Required fields block send",
+      "pass": true
+    },
+    {
+      "name": "Invalid email blocks send",
+      "pass": true
+    },
+    {
+      "name": "EmailJS configured and mocked success",
+      "pass": true
+    },
+    {
+      "name": "EmailJS mocked failure keeps draft",
+      "pass": true
+    },
+    {
+      "name": "Contact Escape restores scroll and focus",
+      "pass": true
+    },
+    {
+      "name": "Back to top",
+      "pass": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "pass": true
+    }
+  ],
+  "emailJsRequestsIntercepted": 2,
+  "realEmailsSent": 0
+}
