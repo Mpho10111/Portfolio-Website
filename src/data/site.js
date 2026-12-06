@@ -143,6 +143,7 @@ export const recognition = {
     ] },
     { id: 'learning', title: 'Continuous Learning', entries: [
       { id: 'green-digital-2026', title: 'Green Digital Infrastructure Training', result: 'Certificate of attendance', year: '2026', src: '/greendigitalcert.png', alt: 'Certificate of attendance presented to Mpho Murashiwa for Green Digital Infrastructure Training on 16–17 April 2026.' },
+      { id: 'agile-foundations-2026', title: 'Introduction to Foundations of Agile and Frameworks', result: 'Certificate of completion', year: '2026', context: 'Simplilearn SkillUp · 6 December 2026', src: '/images/certificates/agile-foundations-2026.png', pdfUrl: '/documents/Introduction-to-Foundations-of-Agile-and-Frameworks.pdf', alt: 'Simplilearn SkillUp certificate of completion awarded to Mpho Murashiwa for Introduction to Foundations of Agile and Frameworks on 6 December 2026.' },
     ] },
   ],
 };
