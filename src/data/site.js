@@ -1,7 +1,7 @@
 export const site = {
   introduction: 'Final-year Computer Science student exploring Business Analytics and Product Management — turning ideas, insights and user needs into practical, people-centred solutions.',
   portrait: '/images/hero-portrait.png',
-  cvUrl: '/documents/Mpho_Murashiwa_Updated_CV.pdf',
+  cvUrl: '/documents/Mpho_Murashiwa_CV_Updated.pdf',
 };
 export const careerFocus = {
   label: '01 / WHERE I FIT',
@@ -138,7 +138,7 @@ export const recognition = {
   groups: [
     { id: 'awards', title: 'Awards & Achievements', entries: [
       { id: 'ibm-z-2025', title: 'IBM Z Datathon', result: 'First Place — South Africa', year: '2025', description: 'Global data science competition.', context: 'Team achievement · IBM & Shooting Stars Foundation', accent: 'gold', src: '/datathon1.png', alt: 'Certificate awarded to Mpho Murashiwa for First Position at TUT, South Africa in the IBM Z Datathon 2025.' },
-      { id: 'dirisa-2025', title: 'Annual DIRISA Student Datathon Challenge', result: 'Third Place — Research', year: '2025', description: 'National data science and research competition.', context: 'Team achievement · DIRISA (CSIR)', accent: 'bronze', src: '/datathon2.png', alt: 'Certificate awarded to Mpho L. Murashiwa, University of the Witwatersrand, for third place research at the Annual DIRISA Student Datathon Challenge, 30 November–3 December 2025.' },
+      { id: 'dirisa-2025', title: 'Annual DIRISA Student Datathon Challenge', result: 'Third Place — Research', year: '2025', description: 'National data science and research competition.', context: 'Team achievement · DIRISA (CSIR)', accent: 'bronze', src: '/images/certificates/dirisa-research-achievement-2025.png', pdfUrl: '/documents/DIRISA_Research_Achievement_2025.pdf', alt: 'Certificate awarded to Mpho L. Murashiwa, University of the Witwatersrand, for third place research at the Annual DIRISA Student Datathon Challenge, 30 November–3 December 2025.' },
       { id: 'ibm-z-ambassador-2026', title: 'IBM Z Datathon 2026', result: 'Campus Ambassador', year: '2026', context: 'Campus Ambassador at Wits University.', src: '/images/certificates/ibm-z-campus-ambassador-2026.png', pdfUrl: '/documents/IBM_Z_Datathon_2026_Campus_Ambassador.pdf', alt: 'Certificate of Appreciation presented to Mpho Murashiwa for support as a Campus Ambassador at Wits University during the IBM Z Datathon 2026.' },
     ] },
     { id: 'learning', title: 'Continuous Learning', entries: [
@@ -155,9 +155,9 @@ export const toolkit = {
   heading: 'What I bring to the table',
   columns: [
     { id: 'build', title: 'Build', subtitle: 'Software & Technology', accent: '#8F8BDB', groups: [
-      { label: 'Languages', skills: ['Python', 'Java', 'C++', 'JavaScript', 'HTML', 'CSS'] },
+      { label: 'Languages & Web Technologies', skills: ['Python', 'Java', 'C++', 'JavaScript', 'HTML', 'CSS'] },
       { label: 'Development', skills: ['React', 'Node.js', 'Express', 'Tailwind CSS'] },
-      { label: 'Practices', skills: ['Git', 'REST APIs', 'Software Testing'] },
+      { label: 'Tools & Practices', skills: ['Git', 'GitHub', 'REST APIs', 'Software Testing'] },
     ] },
     { id: 'understand', title: 'Understand', subtitle: 'Data & Analytics', accent: '#E79CB9', groups: [
       { label: 'Analytics', skills: ['SQL', 'Data Cleaning', 'Exploratory Data Analysis'] },
@@ -165,12 +165,12 @@ export const toolkit = {
       { label: 'Methods', skills: ['Machine Learning', 'Predictive Modelling', 'Data Visualisation'] },
     ] },
     { id: 'shape', title: 'Shape', subtitle: 'Product & Business', accent: '#95C8BA', groups: [
-      { label: 'Planning', skills: ['Requirements Analysis', 'Product Backlogs', 'Project Planning'] },
-      { label: 'Methodologies', skills: ['Agile', 'Scrum', 'UML'] },
-      { label: 'Delivery', skills: ['Documentation', 'Work Tracking', 'Jira', 'Trello', 'Team Collaboration'] },
+      { label: 'Planning & Modelling', skills: ['Requirements Analysis', 'Product Backlogs', 'Project Planning', 'UML'] },
+      { label: 'Methodologies & Frameworks', skills: ['Agile', 'Scrum', 'Waterfall', 'Kanban'] },
+      { label: 'Delivery & Tools', skills: ['Documentation', 'Task Prioritisation', 'Work Tracking', 'Jira', 'Trello'] },
     ] },
   ],
-  interpersonal: { label: 'Professional & Interpersonal Skills', skills: ['Public Speaking', 'Presentations', 'Leadership', 'Communication', 'Problem-Solving', 'Attention to Detail', 'Time Management', 'Diplomacy'] },
+  interpersonal: { label: 'Professional & Interpersonal Skills', skills: ['Public Speaking', 'Presentations', 'Leadership', 'Communication', 'Problem-Solving', 'Attention to Detail', 'Time Management', 'Diplomacy', 'Team Collaboration'] },
 };
 
 export const contact = {
