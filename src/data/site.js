@@ -42,6 +42,17 @@ export const selectedProjects = [
     ],
   },
   {
+    id: 'afma',
+    title: 'AFMA — Church Website',
+    description: 'A website for The Apostolic Faith Mission of Africa.',
+    liveUrl: 'https://afma-portfolio-web.vercel.app/',
+    caseStudyUrl: null,
+    images: [
+      { src: '/images/projects/afma-homepage.png', alt: 'The Apostolic Faith Mission of Africa homepage with a burgundy background and church introduction', caption: 'Homepage' },
+      { src: '/images/projects/afma-history.png', alt: 'AFMA history section showing three generations of church leadership in framed portraits', caption: 'Church history' },
+    ],
+  },
+  {
     id: 'portfolio',
     title: 'Personal Portfolio',
     description: 'Two versions. One evolving story.',
