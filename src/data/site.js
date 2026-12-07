@@ -137,13 +137,14 @@ export const beyondScreen = {
 export const recognition = {
   groups: [
     { id: 'awards', title: 'Awards & Achievements', entries: [
-      { id: 'ibm-z-2025', title: 'IBM Z Datathon 2025', result: 'First place', year: '2025', context: 'Team achievement · at TUT, South Africa', accent: 'gold', src: '/datathon1.png', alt: 'Certificate awarded to Mpho Murashiwa for First Position at TUT, South Africa in the IBM Z Datathon 2025.' },
-      { id: 'dirisa-2025', title: 'Annual DIRISA Student Datathon Challenge', result: 'Third place — Research', year: '2025', context: 'Team achievement · University of the Witwatersrand', accent: 'bronze', src: '/datathon2.png', alt: 'Certificate awarded to Mpho L. Murashiwa, University of the Witwatersrand, for third place research at the Annual DIRISA Student Datathon Challenge, 30 November–3 December 2025.' },
-      { id: 'ibm-z-ambassador-2026', title: 'IBM Z Datathon 2026', result: 'Campus Ambassador', year: '2026', context: 'Wits University · 17 October 2026 · Certificate of Appreciation', src: '/images/certificates/ibm-z-campus-ambassador-2026.png', pdfUrl: '/documents/IBM_Z_Datathon_2026_Campus_Ambassador.pdf', alt: 'Certificate of Appreciation presented to Mpho Murashiwa for support as a Campus Ambassador at Wits University during the IBM Z Datathon on 17 October 2026.' },
+      { id: 'ibm-z-2025', title: 'IBM Z Datathon', result: 'First Place — South Africa', year: '2025', description: 'Global data science competition.', context: 'Team achievement · IBM & Shooting Stars Foundation', accent: 'gold', src: '/datathon1.png', alt: 'Certificate awarded to Mpho Murashiwa for First Position at TUT, South Africa in the IBM Z Datathon 2025.' },
+      { id: 'dirisa-2025', title: 'Annual DIRISA Student Datathon Challenge', result: 'Third Place — Research', year: '2025', description: 'National data science and research competition.', context: 'Team achievement · DIRISA (CSIR)', accent: 'bronze', src: '/datathon2.png', alt: 'Certificate awarded to Mpho L. Murashiwa, University of the Witwatersrand, for third place research at the Annual DIRISA Student Datathon Challenge, 30 November–3 December 2025.' },
+      { id: 'ibm-z-ambassador-2026', title: 'IBM Z Datathon 2026', result: 'Campus Ambassador', year: '2026', context: 'Campus Ambassador at Wits University.', src: '/images/certificates/ibm-z-campus-ambassador-2026.png', pdfUrl: '/documents/IBM_Z_Datathon_2026_Campus_Ambassador.pdf', alt: 'Certificate of Appreciation presented to Mpho Murashiwa for support as a Campus Ambassador at Wits University during the IBM Z Datathon 2026.' },
     ] },
     { id: 'learning', title: 'Continuous Learning', entries: [
       { id: 'green-digital-2026', title: 'Green Digital Infrastructure Training', result: 'Certificate of attendance', year: '2026', src: '/greendigitalcert.png', alt: 'Certificate of attendance presented to Mpho Murashiwa for Green Digital Infrastructure Training on 16–17 April 2026.' },
-      { id: 'agile-foundations-2026', title: 'Introduction to Foundations of Agile and Frameworks', result: 'Certificate of completion', year: '2026', context: 'Simplilearn SkillUp · 6 December 2026', src: '/images/certificates/agile-foundations-2026.png', pdfUrl: '/documents/Introduction-to-Foundations-of-Agile-and-Frameworks.pdf', alt: 'Simplilearn SkillUp certificate of completion awarded to Mpho Murashiwa for Introduction to Foundations of Agile and Frameworks on 6 December 2026.' },
+      { id: 'agile-foundations-2026', title: 'Introduction to Foundations of Agile and Frameworks', result: 'Certificate of completion', year: '2026', context: 'Simplilearn SkillUp', src: '/images/certificates/agile-foundations-2026.png', pdfUrl: '/documents/Introduction-to-Foundations-of-Agile-and-Frameworks.pdf', alt: 'Simplilearn SkillUp certificate of completion awarded to Mpho Murashiwa for Introduction to Foundations of Agile and Frameworks in 2026.' },
+      { id: 'product-management-basics-2026', title: 'Product Management Basics', result: 'Certificate of completion', year: '2026', issuer: 'Simplilearn', completedOn: '2026-12-07', certificateCode: '11132044', context: 'Simplilearn SkillUp', src: '/images/certificates/product-management-basics-2026.png', pdfUrl: '/documents/Project-Management-Basics.pdf', alt: 'Simplilearn SkillUp certificate of completion awarded to Mpho Murashiwa for Product Management Basics in 2026, certificate code 11132044.' },
     ] },
   ],
 };
@@ -166,10 +167,10 @@ export const toolkit = {
     { id: 'shape', title: 'Shape', subtitle: 'Product & Business', accent: '#95C8BA', groups: [
       { label: 'Planning', skills: ['Requirements Analysis', 'Product Backlogs', 'Project Planning'] },
       { label: 'Methodologies', skills: ['Agile', 'Scrum', 'UML'] },
-      { label: 'Delivery', skills: ['Documentation', 'Work Tracking', 'Team Collaboration'] },
+      { label: 'Delivery', skills: ['Documentation', 'Work Tracking', 'Jira', 'Trello', 'Team Collaboration'] },
     ] },
   ],
-  interpersonal: { label: 'Interpersonal Skills', skills: ['Public Speaking', 'Presentations', 'Leadership', 'Communication', 'Problem-Solving'] },
+  interpersonal: { label: 'Professional & Interpersonal Skills', skills: ['Public Speaking', 'Presentations', 'Leadership', 'Communication', 'Problem-Solving', 'Attention to Detail', 'Time Management', 'Diplomacy'] },
 };
 
 export const contact = {

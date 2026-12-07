@@ -62,6 +62,7 @@ export default function Recognition() {
           <div className="recognition-entries">{group.entries.map(item => <button key={item.id} className={`recognition-entry recognition-${item.accent || 'neutral'}`} onClick={() => setCertificate(item)} aria-haspopup="dialog" aria-label={`${item.title}, ${item.result}, ${item.year}. View certificate`}>
             <span className="recognition-result">{item.result}<span>{item.year}</span></span>
             <span className="recognition-name">{item.title}</span>
+            {item.description && <span className="recognition-context">{item.description}</span>}
             {item.context && <span className="recognition-context">{item.context}</span>}
             <span className="recognition-cue" aria-hidden="true">View certificate ↗</span>
           </button>)}</div>
